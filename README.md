@@ -72,4 +72,4 @@ The following individual reflections discuss each team member's experiences, con
 - [Prahalad Prasanna](docs/Reflections/reflection-prahalad.md)
 - [Sylvia Ip](docs/Reflections/reflection-sylvia.md)
 
-For more information, visit our [Reflections Wiki Page](https://github.com/sylvia19ip/CSSD1161-TheArchivists/wiki/Reflections).
+
