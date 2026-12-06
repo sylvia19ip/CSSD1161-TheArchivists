@@ -62,18 +62,14 @@ Due to technical and time constraints, some of the originally listed objectives(
 | Creator Portal | ![Creator Portal](docs/resources/design-document/creator-portal.png)
 </details>
 
+
 ## Reflections
 
-### Group Reflection:
+The following individual reflections discuss each team member's experiences, contributions, and lessons learned throughout The Archivists project.
 
-<!--Will add onto README once team reflection is finalized -Sylvia-->
+- [Alyssa Brown](docs/Reflections/reflection-alyssa.md)
+- [Iven Yu](docs/Reflections/reflection-iven.md)
+- [Prahalad Prasanna](docs/Reflections/reflection-prahalad.md)
+- [Sylvia Ip](docs/Reflections/reflection-sylvia.md)
 
-### Individual Reflection: Alyssa
-
-### Individual Reflection: Iven
-
-### Individual Reflection: Prahalad
-
-### Individual Reflection: Sylvia
-
-This project taught me a lot about collaborating in a group for long periods of time and using different collaboration tools such as Figma and Github. Although I have experienced working in a group before, this is the longest amount of time that I have continuously worked with the same group on the same project. The project taught me about techniques such as setting deadlines, managing different peoples' abilities and schedules, and delivering my own work for other people to do. I struggled somewhat to communicate effectively with my group due to some members' difficulty using Github, however I was able to explain to them and reference the course materials so they were able to contribute. Furthermore, Figma was an unfamiliar tool for me that took learning, since I have never used it before. Finally, this project gave me experience writing technical documentation as well as giving me greater insight into the processes necessary to develop software.
+For more information, visit our [Reflections Wiki Page](https://github.com/sylvia19ip/CSSD1161-TheArchivists/wiki/Reflections).
