@@ -1,4 +1,4 @@
-# Reflection
+# Individual Reflection: Iven Yu
 
 This course has provided me with the skills and knowledge to work in a real workplace environment. Through teamwork, communication, and industry tools like GitHub and Figma, I am confident that I can succeed when given the opportunity.
 
