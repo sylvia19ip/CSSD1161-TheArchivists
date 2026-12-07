@@ -65,7 +65,13 @@ Due to technical and time constraints, some of the originally listed objectives(
 
 ## Reflections
 
-The following individual reflections discuss each team member's experiences, contributions, and lessons learned throughout The Archivists project.
+The following reflections discuss our team's experiences, contributions, and lessons learned throughout The Archivists project.
+
+### Team Reflection
+
+- [Team Reflection](docs/Reflections/team_reflection.md)
+
+### Individual Reflections
 
 - [Alyssa Brown](docs/Reflections/reflection-alyssa.md)
 - [Iven Yu](docs/Reflections/reflection-iven.md)
