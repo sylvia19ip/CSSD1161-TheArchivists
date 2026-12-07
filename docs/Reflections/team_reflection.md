@@ -1,0 +1,5 @@
+# Team Reflection
+
+Throughout this semester, we have developed a variety of workplace skills, most notably in teamwork and communication. Our group successfully divided tasks, managed deadlines, and resolved conflicts effectively. Establishing a primary communication platform allowed us to stay aligned, delegate responsibilities, and hold one another accountable for meeting due dates.
+
+Our main challenge was coordinating schedules to meet in person for initial brainstorming and project documentation. To overcome this, we adopted a mixed approach, combining short sprints after lab sessions with consistent online discussions. Looking ahead, we recognize the need to improve how we collaborate on deciding app functionalities and design elements. However, learning to use tools like Figma and Google Docs as a team proved invaluable, enabling us to divide key features and work simultaneously on different sections. Ultimately, our ability to navigate complex group dynamics and deliver results together has grown significantly since the start of the semester.
