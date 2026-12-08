@@ -15,6 +15,7 @@ The Archivists is designed as a lightweight, mobile reading app that provides a 
 ## Project Documentation:
 - **Wiki**
     - [Wiki Home](../../wiki)
+    - [User, Technical, Developer & Maintenance Documentation](../../Final-Documentation)
     - [Design Wiki](../../wiki/Design)
     - [Design Proposal](../../wiki/Design-Proposal) 
 - **In-Repo Drafts (reviewed via PRs)**
